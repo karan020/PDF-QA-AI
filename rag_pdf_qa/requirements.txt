@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+streamlit
+requests
+pydantic
+python-multipart
+python-dotenv
+pypdf
+sentence-transformers
+faiss-cpu
+numpy
+groq
